@@ -1,4 +1,4 @@
-# API des logos des établissements de Solvaria
+# API des logos des établissements de l'académie de Solvaria
 
 API permettant de consulter les logos des établissements scolaires de Solvaria à partir de leur identifiant UAI/RNE.
 
