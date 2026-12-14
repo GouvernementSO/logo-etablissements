@@ -17,7 +17,7 @@ GET https://api.ac-solvaria.indevs.in/public/api/etablissements/{RNE}/logo
 ### Exemple
 
 ```http
-GET https://api.ac-solvaria.indevs.in/public/api/etablissements/9741188Y/logo
+GET https://api.ac-solvaria.indevs.in/public/api/etablissements/9901847C/logo
 ```
 
 La réponse correspond directement au fichier image du logo de l'établissement.
