@@ -6,12 +6,12 @@ API permettant de consulter les logos des établissements scolaires de Solvaria 
 
 Cette API centralise les références des logos des établissements scolaires afin de faciliter leur intégration dans les services numériques de Solvaria.
 
-Chaque établissement dispose d'une ressource accessible à partir de son identifiant UAI/RNE.
+Chaque établissement dispose d'une ressource accessible à partir de son identifiant NSE/RSE.
 
 ## Endpoint
 
 ```http
-GET https://api.ac-solvaria.indevs.in/public/api/etablissements/{RNE}/logo
+GET https://api.ac-solvaria.indevs.in/public/api/etablissements/{NSE}/logo
 ```
 
 ### Exemple
